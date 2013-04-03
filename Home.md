@@ -4,7 +4,7 @@ Welcome to the zsummer wiki!
 ZSUMMER是一款跨平台的(目前为LINUX/WINDOWS)C++高性能网络基础库.
 # ZSUMMER优点: 
 ### MIT开源 代码可以任意使用在任何场合.
-### 底层使用EPOLL/IOCP实现,采用合理的设计模式, 跨LINUX/WINDOWS平台而几乎不损耗任何性能.
+### 底层使用EPOLL/IOCP实现,采用合理的设计模式, 跨LINUX/WINDOWS平台而几乎不因此损耗任何性能.
 ### 上层接口采用规范的proactor模型, 可灵活适应在常见的网络环境中, 包括高并发高吞吐要求的前端 以及后端DB代理服务 逻辑业务服务等.
 ### 所有代码全手工打造, 代码简约 结构清晰 命名规范 性能稳定.
 
