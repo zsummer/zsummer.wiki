@@ -16,12 +16,12 @@
 每个link以每秒1次 每次1K字节的频率向EPOLL服务器发送数据 EPOLL然后把数据原样返回 客户端做数据完整性校验.  
 测试结果: 40K并发 吞吐量80M  服务端每秒80K的消息包处理与收发,  CPU总占用小于30%.  
 
-2013-04-14 14:03:20 LOG_INFO TotalLinked:40000,  TotalClosed:0 
-        ,  TotalRecvd:6701.3877 M,  TotalSent:6701.3877 M, Recv Speed:39.0660 M,  Send Speed:39.0662 M, 
-        ,  TotalRecvCount:13724442,  TotalSentCount:6862221,  RecvCount Speed:80007.2000 ,  SendCount Speed:40003.8000 ( /mnt/hgfs/E/github/zsummer/test/zsummer_server/main.cpp ) : 104 
-2013-04-14 14:03:25 LOG_INFO TotalLinked:40000,  TotalClosed:0 
-        ,  TotalRecvd:6896.7422 M,  TotalSent:6896.7422 M, Recv Speed:39.0709 M,  Send Speed:39.0709 M, 
-        ,  TotalRecvCount:14124528,  TotalSentCount:7062264,  RecvCount Speed:80017.2000 ,  SendCount Speed:40008.6000 ( /mnt/hgfs/E/github/zsummer/test/zsummer_server/main.cpp ) : 104 
+2013-04-14 14:03:20 LOG_INFO TotalLinked:40000,  TotalClosed:0   
+        ,  TotalRecvd:6701.3877 M,  TotalSent:6701.3877 M, Recv Speed:39.0660 M,  Send Speed:39.0662 M,   
+        ,  TotalRecvCount:13724442,  TotalSentCount:6862221,  RecvCount Speed:80007.2000 ,  SendCount   Speed:40003.8000 ( /mnt/hgfs/E/github/zsummer/test/zsummer_server/main.cpp ) : 104   
+2013-04-14 14:03:25 LOG_INFO TotalLinked:40000,  TotalClosed:0   
+        ,  TotalRecvd:6896.7422 M,  TotalSent:6896.7422 M, Recv Speed:39.0709 M,  Send Speed:39.0709 M,  
+        ,  TotalRecvCount:14124528,  TotalSentCount:7062264,  RecvCount Speed:80017.2000 ,  SendCount   Speed:40008.6000 ( /mnt/hgfs/E/github/zsummer/test/zsummer_server/main.cpp ) : 104   
 
 
 
