@@ -1,13 +1,13 @@
 Welcome to the zsummer wiki!  
   
 # introduction:  
-ZSUMMER是一款C++ 跨平台的 高性能的 轻量级的网络底层库.  
+ZSUMMER是一款C++ 跨平台的 高性能的 轻量级的网络底层库, 支持TCP, UDP, 拥有完善的定时器机制与日志系统.  
 ZSUMMER is a cross-platform C++ high performance lightweight network library.  
 # feature:   
 MIT开源 代码可以任意使用在任何场合.  
 MIT source code can be used in any occasions.  
   
-纯原生 不依赖任何第三方库!  
+纯原生 不依赖任何第三方库, C++98标准.  
 does not rely on any third party libraries  
   
 所有代码全手工打造, 代码简洁清爽 每一句都经过仔细斟酌, 结构清晰顺畅, 命名规范易读, 性能稳定强大 .  
